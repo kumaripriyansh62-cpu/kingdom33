@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Your Kingdom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div>
+            <h1>👑 BUILD YOUR KINGDOM</h1>
+            <p>Create your own medieval empire</p>
+        </div>
+        <div class="resources">
+            <span>🪙 Gold: <b id="gold">300</b></span>
+            <span>🪵 Wood: <b id="wood">150</b></span>
+            <span>👥 People: <b id="people">0</b></span>
+        </div>
+    </header>
+
+    <main>
+        <section class="game-area">
+            <div class="top-info">
+                <span id="day">☀️ Day 1</span>
+                <span id="message">Welcome, King!</span>
+            </div>
+            <canvas id="gameCanvas" width="960" height="576"></canvas>
+            <div class="instructions">
+                Click a building, then click on the map to place it.
+                Click trees to collect wood.
+            </div>
+        </section>
+
+        <aside class="panel">
+            <h2>🏗️ Build Menu</h2>
+
+            <button class="build active" data-type="house">
+                🏠 House <small>50 Gold | 20 Wood</small>
+            </button>
+
+            <button class="build" data-type="farm">
+                🌾 Farm <small>40 Gold | 30 Wood</small>
+            </button>
+
+            <button class="build" data-type="castle">
+                🏰 Castle <small>150 Gold | 80 Wood</small>
+            </button>
+
+            <button class="build" data-type="tower">
+                🗼 Tower <small>60 Gold | 40 Wood</small>
+            </button>
+
+            <button class="build" data-type="road">
+                🛤️ Road <small>5 Gold</small>
+            </button>
+
+            <button class="build" data-type="well">
+                🪣 Well <small>30 Gold | 10 Wood</small>
+            </button>
+
+            <button class="build" data-type="erase">
+                🧹 Remove Building <small>Free</small>
+            </button>
+
+            <hr>
+
+            <button id="collect" class="special">🌳 Collect Wood</button>
+            <button id="cancel" class="special">❌ Cancel Building</button>
+
+            <div class="stats">
+                <h3>📜 Kingdom Status</h3>
+                <p>Buildings: <b id="buildingCount">0</b></p>
+                <p>Happiness: <b id="happiness">100%</b></p>
+                <p>Season: <b id="season">Spring</b></p>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

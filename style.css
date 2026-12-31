@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #17251e;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    background: #263b2c;
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 3px solid #b18a43;
+}
+
+header h1 {
+    color: #f5cf6a;
+    font-size: 25px;
+}
+
+header p {
+    color: #b9c9b8;
+    margin-top: 5px;
+}
+
+.resources {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    background: #17251e;
+    padding: 14px;
+    border-radius: 10px;
+}
+
+.resources span {
+    color: #ffe3a1;
+}
+
+main {
+    display: flex;
+    gap: 18px;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+.game-area {
+    flex: 1;
+    min-width: 0;
+}
+
+.top-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px;
+    background: #304936;
+    border-radius: 8px 8px 0 0;
+}
+
+#message {
+    color: #ffe08a;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #78a85b;
+    border: 3px solid #b18a43;
+    cursor: crosshair;
+}
+
+.instructions {
+    background: #263b2c;
+    padding: 12px;
+    color: #d4dfcc;
+    font-size: 13px;
+    border-radius: 0 0 8px 8px;
+}
+
+.panel {
+    width: 240px;
+    flex-shrink: 0;
+    background: #263b2c;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.panel h2 {
+    color: #f5cf6a;
+    margin-bottom: 15px;
+}
+
+.build, .special {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    background: #3c5940;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    color: white;
+    text-align: left;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.build small {
+    display: block;
+    color: #d4d9ba;
+    margin-top: 5px;
+}
+
+.build:hover, .build.active {
+    background: #687e3e;
+    border-color: #f5cf6a;
+}
+
+.special {
+    background: #73582e;
+    text-align: center;
+}
+
+.special:hover {
+    background: #92713b;
+}
+
+.stats {
+    margin-top: 20px;
+    padding: 12px;
+    background: #17251e;
+    border-radius: 8px;
+}
+
+.stats h3 {
+    color: #f5cf6a;
+    margin-bottom: 12px;
+}
+
+.stats p {
+    margin: 9px 0;
+    color: #d4dfcc;
+}
+
+@media (max-width: 850px) {
+    main {
+        flex-direction: column;
+    }
+
+    .game-area, .panel {
+        width: 100%;
+    }
+
+    .panel {
+        max-width: none;
+    }
+}
